@@ -1,0 +1,13 @@
+{
+  "groups": [
+    {
+      "name": "TydalWorks Vault",
+      "checks": [
+        { "id": "vault-site", "name": "Website", "url": "https://vault.tydalworks.com/", "expect": "TydalWorks Vault" },
+        { "id": "vault-app", "name": "Web vault", "url": "https://vault.tydalworks.com/app/", "expect": "<div id=\"root\"" },
+        { "id": "vault-api", "name": "Sign-in and sync", "url": "https://vault.tydalworks.com/api/healthz", "expect": "\"status\":\"ok\"" },
+        { "id": "vault-pay", "name": "Payments", "url": "https://pay.vault.tydalworks.com/pay/", "expect": "TydalWorks Vault" }
+      ]
+    }
+  ]
+}

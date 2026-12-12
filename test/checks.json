@@ -1,0 +1,5 @@
+{ "groups": [ { "name": "TydalWorks Vault", "checks": [
+  { "id": "vault-site", "name": "Website", "url": "http://127.0.0.1:4299/ok", "expect": "TydalWorks Vault" },
+  { "id": "vault-app", "name": "Web vault", "url": "http://127.0.0.1:4299/ok", "expect": "TydalWorks Vault" },
+  { "id": "vault-api", "name": "Sign-in and sync", "url": "http://127.0.0.1:4299/slow", "expect": "TydalWorks Vault" },
+  { "id": "vault-pay", "name": "Payments", "url": "http://127.0.0.1:4299/down", "expect": "TydalWorks Vault" } ] } ] }

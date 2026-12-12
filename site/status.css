@@ -1,0 +1,40 @@
+/* TydalWorks Status. Footer: the TydalWorks master logo, always. */
+:root{--navy:#0B2540;--ink:#0F172A;--mute:#64748B;--line:#E2E8F0;--bg:#F4F7FA;--up:#14B8A6;--slow:#F59E0B;--down:#DC2626;--none:#CBD5E1}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:#0F766E}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.top{background:#fff;border-bottom:1px solid var(--line)}
+.hdr{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);font-size:18px}
+.brand b{font-weight:700}
+.link{text-decoration:none;font-size:14px}
+main.wrap{padding:28px 20px 40px}
+h2{font-size:17px;margin:32px 0 12px}
+.overall{display:flex;align-items:center;gap:12px;padding:18px 20px;border-radius:12px;color:#fff;font-weight:600;font-size:18px;background:var(--up)}
+.overall.slow{background:var(--slow)}.overall.down{background:var(--down)}.overall.loading{background:#94A3B8}
+.overall .dot{width:12px;height:12px;border-radius:50%;background:#fff;flex:none}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;margin-top:16px;overflow:hidden}
+.card h3{margin:0;padding:14px 18px;font-size:15px;border-bottom:1px solid var(--line)}
+.comp{padding:14px 18px;border-top:1px solid var(--line)}
+.card h3+.comp{border-top:0}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.name{font-weight:600}
+.pill{font-size:13px;font-weight:600;padding:2px 10px;border-radius:99px;background:#CCFBF1;color:#0F766E;white-space:nowrap}
+.pill.slow{background:#FEF3C7;color:#92400E}.pill.down{background:#FEE2E2;color:#991B1B}
+.bars{display:flex;gap:2px;height:30px;margin:10px 0 4px}
+.bars i{flex:1;border-radius:2px;background:var(--none)}
+.bars i.up{background:var(--up)}.bars i.slow{background:var(--slow)}.bars i.down{background:var(--down)}
+.scale{display:flex;justify-content:space-between;font-size:12px;color:var(--mute)}
+.uptime{font-size:13px;color:var(--mute);margin-top:2px}
+.muted{color:var(--mute)}.small{font-size:13px}
+.inc{background:#fff;border:1px solid var(--line);border-left:4px solid var(--slow);border-radius:12px;padding:14px 18px;margin-top:16px}
+.inc.major{border-left-color:var(--down)}.inc.resolved{border-left-color:var(--up)}
+.inc h3{margin:0 0 6px;font-size:16px}
+.upd{margin:8px 0 0}.upd b{text-transform:capitalize}
+.history .inc{margin-top:10px}
+.foot{background:var(--navy);color:#9fb4c7;font-size:14px}
+.foot a{color:#9fb4c7;text-decoration:none}.foot a:hover{color:#fff}
+.foot-in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:22px 20px}
+.foot-brand{display:inline-flex;align-items:center;gap:8px}.foot-logo{width:26px;height:26px;flex:none;display:block}
+@media (max-width:560px){.bars{gap:1px}.bars i{border-radius:1px}}

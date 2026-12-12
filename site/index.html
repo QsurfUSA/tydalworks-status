@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TydalWorks Status</title>
+<meta name="description" content="Whether TydalWorks services are working right now, and past incidents.">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/status.css?v=1">
+</head>
+<body>
+<header class="top">
+  <div class="wrap hdr">
+    <a class="brand" href="/"><img src="/brand/TydalWorks-Master-ocean.svg" width="32" height="32" alt=""><span>TydalWorks <b>Status</b></span></a>
+    <a class="link" href="https://vault.tydalworks.com/">TydalWorks Vault</a>
+  </div>
+</header>
+<main class="wrap">
+  <section id="overall" class="overall loading" aria-live="polite"><span class="dot"></span><span id="overall-text">Checking…</span></section>
+  <section id="active"></section>
+  <section id="groups"></section>
+  <section>
+    <h2>Past incidents</h2>
+    <div id="history" class="history"><p class="muted">Loading…</p></div>
+  </section>
+  <p class="muted small" id="updated"></p>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span class="foot-brand"><img class="foot-logo" src="/brand/TydalWorks-Master-dark.svg" width="26" height="26" alt="" aria-hidden="true"><span>© <span id="yr"></span> <span id="co">TydalWorks</span></span></span>
+    <span><a id="support" href="mailto:support@tydalworks.com">Contact support</a></span>
+  </div>
+</footer>
+<script src="/status.js?v=1"></script>
+</body>
+</html>
